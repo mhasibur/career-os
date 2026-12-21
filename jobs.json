@@ -1,164 +1,34 @@
 {
- "updated": "2026-12-20T12:46:53.898879Z",
+ "updated": "2026-12-21T16:01:06.943645Z",
  "sponsor_list_loaded": true,
  "jobs": [
   {
-   "title": "Vaccine & Immunisation Programme Operations Manager",
-   "company": "UK Health Security Agency",
-   "location": "Canary Wharf, East London",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012184581?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 43327,
-   "salary_max": 53781,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Junior Data Analyst - Cheshire",
-   "company": "FDM Group",
-   "location": "Southwark, South East London",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012184119?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 43789.99,
-   "salary_max": 43789.99,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "25038 - Performance Analyst (London Service Centre Norwich) - London Probation Service",
-   "company": "Ministry of Justice",
-   "location": "Norwich, Norfolk",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012183353?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 28064,
-   "salary_max": 33549,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Data Analyst II",
-   "company": "RELX INC",
+   "title": "Software Engineer - Computational",
+   "company": "KOPE AI Ltd",
    "location": "UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011824958?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 32054.56,
-   "salary_max": 32054.56,
-   "created": "2026-12-20",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015780339?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 39558.69,
+   "salary_max": 39558.69,
+   "created": "2026-12-21",
    "sponsor": true
   },
   {
-   "title": "Data Analytical Consultant (bilingual Spanish & French speaking)",
-   "company": "Dynatrace",
-   "location": "Maidenhead, Windsor & Maidenhead",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011823827?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 35914.54,
-   "salary_max": 35914.54,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Senior Data Engineer",
-   "company": "AECOM",
-   "location": "Bristol, South West England",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011823093?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 74090.27,
-   "salary_max": 74090.27,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Director, Enterprise Architect - London Stock Exchange Group",
-   "company": "London Stock Exchange Group",
+   "title": "Software Engineer",
+   "company": "Wissen Technology",
    "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012305052?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 88281.9,
-   "salary_max": 88281.9,
-   "created": "2026-12-20",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6015979066?se=PKi0uVf98RGwR-gctU1baw&utm_medium=api&utm_source=0322f7dc&v=682AF49D71656935A08FEF7DB14E3BDA1DC02F93",
+   "salary_min": 40000,
+   "salary_max": 55000,
+   "created": "2026-12-21",
    "sponsor": true
   },
   {
-   "title": "Epidemiology & Information Scientist",
-   "company": "UK Health Security Agency",
-   "location": "Deritend, Birmingham",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012178620?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 34759,
-   "salary_max": 42361,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Research Scientist, Statistical Programming",
-   "company": "Flatiron Health",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote",
+   "company": "Grafana Labs",
    "location": "UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012177823?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 119000,
-   "salary_max": 163250,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Senior Research Scientist, Simulation",
-   "company": "Surgo Health",
-   "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012175624?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 54575.9,
-   "salary_max": 54575.9,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Epidemiology & Information Scientist",
-   "company": "UK Health Security Agency",
-   "location": "Deritend, Birmingham",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012169588?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 34759,
-   "salary_max": 42361,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Product Data Scientist - London",
-   "company": "Conveo.ai",
-   "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012169118?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 116000,
-   "salary_max": 133000,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Data Engineering Lead / Manager",
-   "company": "ManyPets",
-   "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012166294?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 77508.32,
-   "salary_max": 77508.32,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Research Internship",
-   "company": "Oxford Nanopore Technologies",
-   "location": "Littlemore, Oxford",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012165997?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 27573.47,
-   "salary_max": 27573.47,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Enterprise Data Architect",
-   "company": "Norton Rose Fulbright LLP",
-   "location": "Newcastle Upon Tyne, Tyne & Wear",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011910722?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 73670.55,
-   "salary_max": 73670.55,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Food Scientist",
-   "company": "Metalchemy",
-   "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011852679?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 32000,
-   "salary_max": 36000,
+   "url": "https://www.adzuna.co.uk/jobs/details/6012668073?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 0,
+   "salary_max": 63,
    "created": "2026-12-20",
    "sponsor": true
   },
@@ -166,7 +36,7 @@
    "title": "Principal Machine Learning Engineer - London Stock Exchange Group",
    "company": "London Stock Exchange Group",
    "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012305048?utm_medium=api&utm_source=0322f7dc",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6012305048?se=PKi0uVf98RGwR-gctU1baw&utm_medium=api&utm_source=0322f7dc&v=718094D2E3A6EB0A8B92B9C73FA344B10231CC83",
    "salary_min": 100889.29,
    "salary_max": 100889.29,
    "created": "2026-12-20",
@@ -176,7 +46,7 @@
    "title": "Machine Learning Quality Engineer - London Stock Exchange Group",
    "company": "London Stock Exchange Group",
    "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012305045?utm_medium=api&utm_source=0322f7dc",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6012305045?se=PKi0uVf98RGwR-gctU1baw&utm_medium=api&utm_source=0322f7dc&v=81F528B3F14F25765FC099CD6A162696B4B93D89",
    "salary_min": 45456.93,
    "salary_max": 45456.93,
    "created": "2026-12-20",
@@ -213,176 +83,6 @@
    "sponsor": true
   },
   {
-   "title": "Technical Architect - London Stock Exchange Group",
-   "company": "London Stock Exchange Group",
-   "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012305050?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 47475.32,
-   "salary_max": 47475.32,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Forward Deployed AI Engineer - Barings",
-   "company": "Barings",
-   "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012304939?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 68914.05,
-   "salary_max": 68914.05,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Staff Software Engineer (Cloud Platform & Infrastructure)",
-   "company": "Proofpoint",
-   "location": "Belfast, Northern Ireland",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012183477?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 62567.34,
-   "salary_max": 62567.34,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Developer Engagement Lead",
-   "company": "Morgan Stanley",
-   "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012182987?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 55264.53,
-   "salary_max": 55264.53,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Lead Data and Integration Engineer",
-   "company": "NIE Networks",
-   "location": "UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012181144?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 70912.09,
-   "salary_max": 70912.09,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Radar Instructor",
-   "company": "Saab",
-   "location": "UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012179029?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 55350.14,
-   "salary_max": 55350.14,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Intern C# Developer",
-   "company": "Motorola Solutions",
-   "location": "Glasgow, Scotland",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6012177336?se=pu6nbnP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=0322f7dc&v=3DA5D2D65F0BDF43185D28A90E65F051928DAB26",
-   "salary_min": 32562.97,
-   "salary_max": 32562.97,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Lead Software Engineer (YDB Team)",
-   "company": "Nebius",
-   "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012175493?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 136667.06,
-   "salary_max": 136667.06,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Senior Software Engineer",
-   "company": "Graphcore",
-   "location": "Bristol, South West England",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012174419?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 63319.96,
-   "salary_max": 63319.96,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Senior System Engineer (Storage Virtualization Team)",
-   "company": "Nebius",
-   "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012169816?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 110723.13,
-   "salary_max": 110723.13,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Director of Operations",
-   "company": "Freetrade",
-   "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012168915?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 106756.74,
-   "salary_max": 106756.74,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Senior AI-First Software Engineer, Commerce",
-   "company": "Google",
-   "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/land/ad/6012167202?se=pu6nbnP88RGfLuwQO5t2CQ&utm_medium=api&utm_source=0322f7dc&v=E31F2B114A96B8793D835101C67A0AE5B8EC1DFA",
-   "salary_min": 63028.24,
-   "salary_max": 63028.24,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Applied AI Engineer, Plugins",
-   "company": "OpenAI",
-   "location": "London, UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6012166411?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 70929.27,
-   "salary_max": 70929.27,
-   "created": "2026-12-20",
-   "sponsor": true
-  },
-  {
-   "title": "Trainee Project Manager - no experience needed",
-   "company": "NEWTO TRAINING LIMITED",
-   "location": "North West London, London",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011616903?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 55000,
-   "salary_max": 55000,
-   "created": "2026-12-19",
-   "sponsor": true
-  },
-  {
-   "title": "Senior Business Intelligence Analyst/Data Engineer",
-   "company": "The ACI Group",
-   "location": "UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011338376?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 54707.79,
-   "salary_max": 54707.79,
-   "created": "2026-12-19",
-   "sponsor": true
-  },
-  {
-   "title": "Sr Director Analyst, HR Technology/HR Data Governance and Management",
-   "company": "Gartner",
-   "location": "UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011338095?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 51633.89,
-   "salary_max": 51633.89,
-   "created": "2026-12-19",
-   "sponsor": true
-  },
-  {
-   "title": "Business Intelligence Officer – SEND",
-   "company": "London Borough of Bexley",
-   "location": "Bexleyheath, Kent",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011011624?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 45939,
-   "salary_max": 52926,
-   "created": "2026-12-19",
-   "sponsor": true
-  },
-  {
    "title": "Senior Databricks Consultant - Data & AI Engineering",
    "company": "EPAM Systems",
    "location": "London, UK",
@@ -393,14 +93,314 @@
    "sponsor": true
   },
   {
-   "title": "Staff Machine Learning Engineer - AI Models",
-   "company": "Grafana Labs",
-   "location": "UK",
-   "url": "https://www.adzuna.co.uk/jobs/details/6011338322?utm_medium=api&utm_source=0322f7dc",
-   "salary_min": 43561.32,
-   "salary_max": 43561.32,
+   "title": "Senior Counsel - Nuclear, Defence, Technology & Commercial",
+   "company": "Amentum",
+   "location": "London, UK",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011161577?se=PKi0uVf98RGwR-gctU1baw&utm_medium=api&utm_source=0322f7dc&v=3CAF33393A1376463F893042ECFAFF2FA76BB0F6",
+   "salary_min": 90653.66,
+   "salary_max": 90653.66,
    "created": "2026-12-19",
    "sponsor": true
+  },
+  {
+   "title": "AI ML Computational Science – Asset Intelligence Lead / Manager",
+   "company": "Accenture",
+   "location": "London, UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6011011465?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 84551.87,
+   "salary_max": 84551.87,
+   "created": "2026-12-19",
+   "sponsor": true
+  },
+  {
+   "title": "Applied AI Scientist (Data & Machine Learning)",
+   "company": "Limited",
+   "location": "London, UK",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6011009507?se=PKi0uVf98RGwR-gctU1baw&utm_medium=api&utm_source=0322f7dc&v=DCBC9712A34AB3665424C7B36F242949D50ED07A",
+   "salary_min": 57379.77,
+   "salary_max": 57379.77,
+   "created": "2026-12-19",
+   "sponsor": true
+  },
+  {
+   "title": "Engineer II - Edge AI",
+   "company": "Hudl",
+   "location": "London, UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6010996675?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 54000,
+   "salary_max": 90000,
+   "created": "2026-12-19",
+   "sponsor": true
+  },
+  {
+   "title": "AI/ML Computational Scientist",
+   "company": "Accenture",
+   "location": "London, UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6010996549?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 56218.13,
+   "salary_max": 56218.13,
+   "created": "2026-12-19",
+   "sponsor": true
+  },
+  {
+   "title": "Staff Machine Learning Engineer, Pricing and Customization",
+   "company": "Hopper",
+   "location": "UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6010990144?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 195000,
+   "salary_max": 235000,
+   "created": "2026-12-19",
+   "sponsor": true
+  },
+  {
+   "title": "Senior Director Financial Services Analytics",
+   "company": "Dentsu",
+   "location": "UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015979810?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 83412.26,
+   "salary_max": 83412.26,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Quantitative Analyst",
+   "company": "Spectrum IT Recruitment",
+   "location": "London, UK",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6015979308?se=oqckt1f98RGIsuCVPqQ2Yg&utm_medium=api&utm_source=0322f7dc&v=3FDCEDA0D962C04408B673B762D24DF795717A97",
+   "salary_min": 100000,
+   "salary_max": 120000,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "AI Technical Lead Engineering Simulation",
+   "company": "interAct Consulting Limited",
+   "location": "London, UK",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6015979168?se=oqckt1f98RGIsuCVPqQ2Yg&utm_medium=api&utm_source=0322f7dc&v=C256FEC7236F309D3FAD0CE4980AECFF3C93B492",
+   "salary_min": 104000,
+   "salary_max": 110500,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Aspiring Maths Teacher Program - £36,500 Permanent Contract",
+   "company": "EdEx - Education Recruitment",
+   "location": "London, UK",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6015978902?se=oqckt1f98RGIsuCVPqQ2Yg&utm_medium=api&utm_source=0322f7dc&v=7937495912D21926E1CFEF05308A07D82A1FB4DD",
+   "salary_min": 26500,
+   "salary_max": 36500,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Lead Data Scientist",
+   "company": "Markit India Services Private Limited",
+   "location": "London, UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015978517?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 54796.45,
+   "salary_max": 54796.45,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Data Science Product Lead",
+   "company": "Lloyds Banking Group",
+   "location": "Bristol, South West England",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015978530?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 92701,
+   "salary_max": 109060,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Senior Product Manager, Disability",
+   "company": "CCC is",
+   "location": "UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015978331?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 58954.88,
+   "salary_max": 58954.88,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Senior Specialist, Demand Analytics",
+   "company": "Entegris",
+   "location": "UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015978178?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 53486.48,
+   "salary_max": 53486.48,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Data Science Manager",
+   "company": "Future Publishing",
+   "location": "Cardiff, Cardiff County",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015977906?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 80000,
+   "salary_max": 90000,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Data Scientist - Model Developer",
+   "company": "Capital One UK",
+   "location": "Sneinton, Nottingham",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015898640?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 62000,
+   "salary_max": 102000,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Product Management Director",
+   "company": "Cirata",
+   "location": "Ormeau, Belfast",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015863623?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 89310.53,
+   "salary_max": 89310.53,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Software Engineer",
+   "company": "Cirata",
+   "location": "Ormeau, Belfast",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015863621?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 56729.5,
+   "salary_max": 56729.5,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "SDET / Automation QA Engineer",
+   "company": "Cirata",
+   "location": "Ormeau, Belfast",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015863622?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 62159.17,
+   "salary_max": 62159.17,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Senior Product Manager - Pharma Products",
+   "company": "83zero Ltd",
+   "location": "Fetcham, Leatherhead",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6015849216?se=oqckt1f98RGIsuCVPqQ2Yg&utm_medium=api&utm_source=0322f7dc&v=DC2A41D7BA1052BAF243F367FE83BECCCF901788",
+   "salary_min": 80000,
+   "salary_max": 90000,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Senior Product Manager - HCP Growth",
+   "company": "83zero Ltd",
+   "location": "Fetcham, Leatherhead",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6015849183?se=oqckt1f98RGIsuCVPqQ2Yg&utm_medium=api&utm_source=0322f7dc&v=830D1B017549001A3F1FE8DC9C4E9238EEDC8493",
+   "salary_min": 80000,
+   "salary_max": 90000,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Senior Product Manager - Data Products",
+   "company": "83zero Ltd",
+   "location": "Fetcham, Leatherhead",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6015849144?se=oqckt1f98RGIsuCVPqQ2Yg&utm_medium=api&utm_source=0322f7dc&v=6045690F96957C2B361805671F56BD7D40B4C7EA",
+   "salary_min": 80000,
+   "salary_max": 90000,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Employee Relations Advisor",
+   "company": "Alois Technologies Limited",
+   "location": "UK",
+   "url": "https://www.adzuna.co.uk/jobs/land/ad/6015689248?se=oqckt1f98RGIsuCVPqQ2Yg&utm_medium=api&utm_source=0322f7dc&v=48A1EBE917C68ED7659718493E94FC4E6BB90E39",
+   "salary_min": 169000,
+   "salary_max": 195000,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Distinguished Engineer - Machine Learning",
+   "company": "Capital One UK",
+   "location": "UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015332775?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 80794.45,
+   "salary_max": 80794.45,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Data Scientist - Model Developer",
+   "company": "Capital One UK",
+   "location": "UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015332725?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 57025.99,
+   "salary_max": 57025.99,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Lead Data Scientist /Deep Learning Practitioner",
+   "company": "Capital One UK",
+   "location": "UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015332684?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 58126.89,
+   "salary_max": 58126.89,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Software Engineer",
+   "company": "The Boeing Company",
+   "location": "Bristol, South West England",
+   "url": "https://www.adzuna.co.uk/jobs/details/6015010585?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 49405.33,
+   "salary_max": 49405.33,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Principal Data Scientist",
+   "company": "Common App",
+   "location": "UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6014883428?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 57738.32,
+   "salary_max": 57738.32,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "VP Marketing, MNI",
+   "company": "Centific",
+   "location": "UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6014883316?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 67238.94,
+   "salary_max": 67238.94,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Senior Data Operational Analyst",
+   "company": "Alterego AI, Inc.",
+   "location": "UK",
+   "url": "https://www.adzuna.co.uk/jobs/details/6014263931?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 49988.18,
+   "salary_max": 49988.18,
+   "created": "2026-12-21",
+   "sponsor": false
+  },
+  {
+   "title": "Data Scientist - Model Developer",
+   "company": "Capital One UK",
+   "location": "Woodthorpe, Loughborough",
+   "url": "https://www.adzuna.co.uk/jobs/details/6014262579?utm_medium=api&utm_source=0322f7dc",
+   "salary_min": 60106.65,
+   "salary_max": 60106.65,
+   "created": "2026-12-21",
+   "sponsor": false
   }
  ]
 }
